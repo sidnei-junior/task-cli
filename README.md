@@ -1,6 +1,6 @@
 # Task-CLI
 
-A powerful command-line interface (CLI) tool for efficient task management built with Go.
+A command-line interface (CLI) tool for task management built with Go.
 
 ## Features
 
